@@ -1,6 +1,7 @@
 # Negative Resolution of Goebel's Questions 5 & 6 (`FORM-20500`): Nonexistence of Maximally Rotund 2D Banach Spaces for Every $a \in (0, 2)$
 
 [![unsolved-science PR #4902](https://img.shields.io/badge/unsolved--science-PR%20%234902-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4902)
+[![Verify Lean 4](https://github.com/sntntHb/goebel-rotundity-questions56-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/goebel-rotundity-questions56-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete, machine-verified negative resolution of **Kazimierz Goebel's Questions 5 & 6** (plus sharp asymptotic slope progress on **Question 4**) from:
 
